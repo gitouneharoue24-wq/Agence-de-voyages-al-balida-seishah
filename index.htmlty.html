@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>وكالة البرواڨية للسياحة والأسفار | البليدة</title>
+    
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.rtl.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;800&display=swap" rel="stylesheet">
+    
+    <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <style>
+        :root {
+            --primary: #c19b4a; /* ذهبي ملكي */
+            --secondary: #1a4731; /* أخضر إسلامي داكن */
+            --light-gold: #f4ece1;
+            --white: #ffffff;
+        }
+
+        body {
+            font-family: 'Cairo', sans-serif;
+            overflow-x: hidden;
+            background-color: #fafafa;
+        }
+
+        /* Navbar */
+        .navbar {
+            padding: 12px 0;
+            background: rgba(255, 255, 255, 0.98);
+            border-bottom: 4px solid var(--primary);
+            box-shadow: 0 4px 15px rgba(0,0,0,0.05);
+        }
+        .navbar-brand { font-weight: 800; font-size: 1.6rem; color: var(--secondary) !important; }
+
+        /* Hero Section */
+        .hero {
+            height: 85vh;
+            background: linear-gradient(rgba(0,0,0,0.5), rgba(0,0,0,0.5)), 
+                        url('https://images.unsplash.com/photo-1591604129939-f1efa4d9f7fa?ixlib=rb-4.0.3&auto=format&fit=crop&w=1920&q=80'); /* صورة معتمرين */
+            background-size: cover;
+            background-position: center;
+            display: flex;
+            align-items: center;
+            color: white;
+            text-align: center;
+        }
+
+        .hero-content h1 { font-size: 3.8rem; font-weight: 800; text-shadow: 2px 2px 10px rgba(0,0,0,0.3); }
+        .hero-content .highlight { color: var(--primary); }
+
+        /* Feature Cards */
+        .glass-card {
+            background: white;
+            border-radius: 20px;
+            padding: 35px;
+            transition: 0.4s;
+            border: 1px solid #eee;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+        }
+        .glass-card:hover { transform: translateY(-10px); border-color: var(--primary); }
+        .glass-card i { color: var(--primary); font-size: 2.5rem; margin-bottom: 20px; }
+
+        /* Package Cards */
+        .package-card {
+            border-radius: 25px;
+            overflow: hidden;
+            border: none;
+            box-shadow: 0 15px 40px rgba(0,0,0,0.1);
+            background: #fff;
+            transition: 0.3s;
+        }
+        .package-card:hover { transform: scale(1.02); }
+
+        .package-img-box {
+            position: relative;
+            height: 250px;
+            overflow: hidden;
+        }
+        .package-img-box img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .badge-price {
+            position: absolute;
+            top: 20px;
+            right: 20px;
+            background: var(--secondary);
+            color: white;
+            padding: 10px 20px;
+            border-radius: 50px;
+            font-weight: 800;
+            font-size: 1.1rem;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.2);
+        }
+
+        .btn-booking {
+            background: #25d366;
+            color: white;
+            border: none;
+            padding: 15px 25px;
+            border-radius: 50px;
+            font-weight: 700;
+            width: 100%;
+            transition: 0.3s;
+            text-decoration: none;
+            display: inline-block;
+        }
+        .btn-booking:hover { background: #128c7e; color: white; transform: translateY(-3px); }
+
+        /* Contact Section */
+        .contact-box {
+            background: var(--secondary);
+            color: white;
+            border-radius: 30px;
+            padding: 50px;
+            margin-top: -50px;
+            position: relative;
+            z-index: 5;
+        }
+
+        .floating-wa {
+            position: fixed; bottom: 30px; left: 30px;
+            width: 70px; height: 70px; background: #25d366;
+            border-radius: 50%; display: flex; align-items: center; justify-content: center;
+            color: white; font-size: 35px; z-index: 1000; box-shadow: 0 10px 25px rgba(37,211,102,0.3);
+        }
+
+        footer { background: #111; color: #aaa; padding: 60px 0 30px; }
+    </style>
+</head>
+<body>
+
+    <a href="https://wa.me/213772940768" class="floating-wa shadow-lg" target="_blank">
+        <i class="fab fa-whatsapp"></i>
+    </a>
+
+    <nav class="navbar navbar-expand-lg sticky-top">
+        <div class="container">
+            <a class="navbar-brand" href="#">
+                <i class="fas fa-kaaba text-primary me-2"></i> وكالة البرواڨية - البليدة
+            </a>
+            <button class="navbar-toggler" type="button" data-bs-target="#mainNav" data-bs-toggle="collapse">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="mainNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#home">الرئيسية</a></li>
+                    <li class="nav-item"><a class="nav-link fw-bold" href="#packages">عروض العمرة</a></li>
+                    <li class="nav-item"><a class="nav-link btn btn-primary text-white px-4 ms-lg-3 rounded-pill" href="tel:0772940768">اتصل بنا</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <section class="hero" id="home">
+        <div class="container hero-content" data-aos="fade-up">
+            <h1 class="mb-3">خدمتكم شرف لنا في <br><span class="highlight">وكالة البرواڨية للسياحة</span></h1>
+            <p class="lead mb-4 fs-4 px-md-5">انطلقوا معنا من قلب مدينة البليدة نحو أطهر بقاع الأرض في رحلة إيمانية متكاملة</p>
+            <a href="#packages" class="btn btn-primary btn-lg rounded-pill px-5 py-3 fw-bold">استكشف برامج 2026</a>
+        </div>
+    </section>
+
+    <section class="py-5">
+        <div class="container">
+            <div class="row g-4 text-center">
+                <div class="col-md-3" data-aos="zoom-in">
+                    <div class="glass-card">
+                        <i class="fas fa-user-check"></i>
+                        <h5>تأطير بشري دائم</h5>
+                        <p class="small">مرافقون ومرشدون دينيون متواجدون معكم في كل لحظة.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="zoom-in" data-aos-delay="100">
+                    <div class="glass-card">
+                        <i class="fas fa-hands-praying"></i>
+                        <h5>رعاية المعتمرين</h5>
+                        <p class="small">نهتم بكبار السن ونوفر لهم كل سبل الراحة والتنقل.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="zoom-in" data-aos-delay="200">
+                    <div class="glass-card">
+                        <i class="fas fa-heart"></i>
+                        <h5>مصداقية تامة</h5>
+                        <p class="small">خبرة سنوات في خدمة ضيوف الرحمن بفرعينا البليدة والبرواقية.</p>
+                    </div>
+                </div>
+                <div class="col-md-3" data-aos="zoom-in" data-aos-delay="300">
+                    <div class="glass-card">
+                        <i class="fas fa-bus-alt"></i>
+                        <h5>نقل مريح</h5>
+                        <p class="small">حافلات حديثة ومكيفة لضمان راحتكم أثناء الزيارات.</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="packages" class="py-5 bg-light">
+        <div class="container">
+            <div class="text-center mb-5" data-aos="fade-down">
+                <h2 class="fw-bold display-5">برامج العمرة المقترحة</h2>
+                <div class="mx-auto bg-primary mb-3" style="height: 5px; width: 80px; border-radius: 2px;"></div>
+                <p class="text-muted fs-5">برامج مدروسة بعناية لتناسب جميع ميزانياتكم</p>
+            </div>
+
+            <div class="row g-4">
+                <div class="col-md-4" data-aos="fade-up">
+                    <div class="package-card">
+                        <div class="package-img-box">
+                            <span class="badge-price">199,000 دج</span>
+                            <img src="https://images.unsplash.com/photo-1596422846543-75c6fc197f07?auto=format&fit=crop&w=800&q=80" alt="معتمر يدعو">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="fw-bold mb-3">فندق أبراج جنادرية</h5>
+                            <p class="text-muted small mb-4"><i class="fas fa-users me-2"></i> مناسب جداً للعائلات والمجموعات</p>
+                            <ul class="list-unstyled text-end small mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i> تأطير إداري وصحي</li>
+                                <li><i class="fas fa-check text-success me-2"></i> رحلة لمدة 15 أو 21 يوم</li>
+                                <li><i class="fas fa-check text-success me-2"></i> قريب من مصلى الحرم</li>
+                            </ul>
+                            <a href="https://wa.me/213772940768" class="btn-booking">
+                                <i class="fab fa-whatsapp me-2"></i> احجز الآن من البليدة
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="100">
+                    <div class="package-card border-primary" style="border: 2px solid var(--primary);">
+                        <div class="package-img-box">
+                            <span class="badge-price" style="background: var(--primary);">209,000 دج</span>
+                            <img src="https://images.unsplash.com/photo-1549468057-5b7fa1a41d7a?auto=format&fit=crop&w=800&q=80" alt="معتمرين في المدينة">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="fw-bold mb-3">فندق شذا الوسام ⭐⭐⭐⭐</h5>
+                            <p class="text-muted small mb-4"><i class="fas fa-star text-warning"></i> خدمات فندقية راقية ومتميزة</p>
+                            <ul class="list-unstyled text-end small mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i> غرف واسعة ومجهزة</li>
+                                <li><i class="fas fa-check text-success me-2"></i> زيارات للمشاعر بالمدينة ومكة</li>
+                                <li><i class="fas fa-check text-success me-2"></i> هدايا للمعتمرين</li>
+                            </ul>
+                            <a href="https://wa.me/213772940768" class="btn-booking">
+                                <i class="fab fa-whatsapp me-2"></i> تواصل معنا فوراً
+                            </a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="col-md-4" data-aos="fade-up" data-aos-delay="200">
+                    <div class="package-card">
+                        <div class="package-img-box">
+                            <span class="badge-price">229,000 دج</span>
+                            <img src="https://images.unsplash.com/photo-1564594736653-27d9255653b3?auto=format&fit=crop&w=800&q=80" alt="دعاء بخشوع">
+                        </div>
+                        <div class="p-4 text-center">
+                            <h5 class="fw-bold mb-3">فندق شذا غزة (المتميز)</h5>
+                            <p class="text-muted small mb-4"><i class="fas fa-map-marker-alt me-2"></i> موقع استراتيجي وتسهيلات كبيرة</p>
+                            <ul class="list-unstyled text-end small mb-4">
+                                <li><i class="fas fa-check text-success me-2"></i> رحلات جوية مباشرة</li>
+                                <li><i class="fas fa-check text-success me-2"></i> وجبات فطور اختيارية</li>
+                                <li><i class="fas fa-check text-success me-2"></i> مرافقة طبية طوال الرحلة</li>
+                            </ul>
+                            <a href="https://wa.me/213772940768" class="btn-booking">
+                                <i class="fab fa-whatsapp me-2"></i> استفسر عن المقاعد
+                            </a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <div class="container pb-5">
+        <div class="contact-box shadow-lg text-center" data-aos="flip-up">
+            <h2 class="fw-bold mb-4">للحجز والاستفسار في مكتبنا بالبليدة</h2>
+            <p class="fs-5 mb-4">يسعدنا استقبالكم وتقديم كافة المعلومات لتسهيل رحلتكم</p>
+            <div class="d-flex flex-column flex-md-row justify-content-center gap-4">
+                <div class="fs-4 fw-bold"><i class="fas fa-phone-alt me-2 text-primary"></i> 0772.94.07.68</div>
+                <div class="fs-4 fw-bold"><i class="fas fa-map-marker-alt me-2 text-primary"></i> وسط مدينة البليدة</div>
+            </div>
+        </div>
+    </div>
+
+    <footer>
+        <div class="container text-center">
+            <h3 class="text-white fw-bold mb-4">وكالة البرواڨية للسياحة والأسفار</h3>
+            <p class="mb-4">فرع البليدة - فرع البرواڨية | خبرة واحترافية في خدمة ضيوف الرحمن</p>
+            <div class="social-links mb-5">
+                <a href="#" class="text-white mx-3 fs-3"><i class="fab fa-facebook"></i></a>
+                <a href="#" class="text-white mx-3 fs-3"><i class="fab fa-instagram"></i></a>
+                <a href="#" class="text-white mx-3 fs-3"><i class="fab fa-viber"></i></a>
+            </div>
+            <p class="small opacity-50">جميع الحقوق محفوظة &copy; 2026 | البليدة سياحة وأسفار</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+    <script>
+        AOS.init({ duration: 1000, once: true });
+    </script>
+</body>
+</html>
